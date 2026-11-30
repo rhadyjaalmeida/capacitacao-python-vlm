@@ -1,0 +1,20 @@
+# Capacitação Python rumo a VLM
+
+**Autora:** Rhadyja Almeida Barbosa
+
+Objetivo: praticar Python, do básico ao tratamento de texto e imagens, como preparação para trabalhar com modelos de linguagem e visão (VLM).
+
+## Semanas
+
+| Semana | Assunto | Notebook |
+|---|---|---|
+| 1 | Fundamentos de Python | [`semana1/`](semana1/) |
+| 2 | Strings, imagens com Pillow e GitHub | [`semana2/semana2_rhadyja_barbosa.ipynb`](semana2/semana2_rhadyja_barbosa.ipynb) |
+
+## Como rodar a semana 2 no Colab
+
+1. Copie a pasta `semana2/` para `MyDrive/capacitacao-python-vlm/semana2` no Google Drive.
+2. Abra `semana2_rhadyja_barbosa.ipynb` no Colab.
+3. *Runtime > Restart and run all* e autorize o acesso ao Drive.
+
+Se a pasta `dados/` não estiver no Drive, o notebook gera as imagens de exemplo sozinho. O texto da tarefa 2 precisa estar em `dados/texto.txt`.
