@@ -4,6 +4,12 @@
 
 Objetivo: aprender Python passo a passo, do básico ao tratamento de texto e imagens, para chegar preparada ao trabalho com modelos de linguagem e visão (VLM).
 
+## Ferramentas
+
+- Python 3 e Google Colab
+- Pillow para imagens
+- GitHub para guardar os notebooks
+
 ## Semanas
 
 | Semana | Assunto | Notebook |
