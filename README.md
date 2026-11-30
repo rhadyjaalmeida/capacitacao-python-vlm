@@ -2,7 +2,7 @@
 
 **Autora:** Rhadyja Almeida Barbosa
 
-Objetivo: praticar Python, do básico ao tratamento de texto e imagens, como preparação para trabalhar com modelos de linguagem e visão (VLM).
+Objetivo: aprender Python passo a passo, do básico ao tratamento de texto e imagens, para chegar preparada ao trabalho com modelos de linguagem e visão (VLM).
 
 ## Semanas
 
