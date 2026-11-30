@@ -24,3 +24,8 @@ Objetivo: aprender Python passo a passo, do básico ao tratamento de texto e ima
 3. *Runtime > Restart and run all* e autorize o acesso ao Drive.
 
 Se a pasta `dados/` não estiver no Drive, o notebook gera as imagens de exemplo sozinho. O texto da tarefa 2 precisa estar em `dados/texto.txt`.
+
+## Progresso
+
+- [ ] Semana 1 — notebook enviado
+- [x] Semana 2 — tarefas 1 a 5 concluídas e testadas com *Restart and run all*
